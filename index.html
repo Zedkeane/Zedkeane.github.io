@@ -1,1 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zedkeane | System Online</title>
+    <style>
+        :root {
+            --bg-color: #0f0f0f;
+            --text-primary: #e0e0e0;
+            --text-secondary: #888888;
+            --accent-color: #32cd32; /* 终端绿 */
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg-color);
+            color: var(--text-primary);
+            font-family: 'Courier New', Courier, monospace; /* 极客等宽字体 */
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+        }
+
+        .container {
+            text-align: left;
+            padding: 2rem;
+            border-left: 2px solid var(--accent-color);
+            animation: fadeIn 2s ease-in-out;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin: 0 0 1rem 0;
+            letter-spacing: -1px;
+            font-weight: normal;
+        }
+
+        p {
+            color: var(--text-secondary);
+            font-size: 1rem;
+            margin: 0.5rem 0;
+            line-height: 1.6;
+        }
+
+        .status {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 2rem;
+            color: var(--accent-color);
+        }
+
+        .cursor {
+            display: inline-block;
+            width: 10px;
+            height: 1rem;
+            background-color: var(--accent-color);
+            animation: blink 1s infinite;
+        }
+
+        /* 简单的淡入动画 */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* 光标闪烁动画 */
+        @keyframes blink {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="status">System Status: Reconstruction // Online</div>
+        <h1>Zedkeane</h1>
+        <p>> INFJ / Architect / Developer</p>
+        <p>> Current Objective: Establishing Order.</p>
+        <p>> Loading assets... <span class="cursor"></span></p>
+    </div>
+
+</body>
+</html>
 
